@@ -1,0 +1,12 @@
+[
+  { "name": "Alice Martin", "phone": "0612345678" },
+  { "name": "Bob Dupont", "phone": "0623456789" },
+  { "name": "Claire Lemoine", "phone": "0634567890" },
+  { "name": "David Moreau", "phone": "0645678901" },
+  { "name": "Emma Bernard", "phone": "0656789012" },
+  { "name": "François Petit", "phone": "0667890123" },
+  { "name": "Gabrielle Simon", "phone": "0612398765" },
+  { "name": "Hugo Laurent", "phone": "0623412345" },
+  { "name": "Isabelle Roux", "phone": "0612300001" },
+  { "name": "Julien Blanc", "phone": "0612300002" }
+]
